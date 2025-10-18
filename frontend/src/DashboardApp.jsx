@@ -543,7 +543,31 @@ function DashboardApp() {
       )}
 
       {/* Key Metrics Row */}
-      {metricsSummary && (
+      {!metricsSummary ? (
+        <div className="grid gap-6 md:grid-cols-3 animate-pulse">
+          {['daily', 'weekly', 'monthly'].map(period => (
+            <div key={period} className="rounded-2xl bg-white/90 backdrop-blur p-6 shadow-lg border border-blue-100">
+              <div className="flex items-center justify-between mb-4">
+                <div className="h-4 bg-slate-200 rounded w-1/2"></div>
+                <div className="h-6 w-12 bg-slate-200 rounded-full"></div>
+              </div>
+              <div className="mb-6">
+                <div className="h-10 bg-slate-200 rounded w-20 mb-2"></div>
+                <div className="h-3 bg-slate-200 rounded w-32 mb-1"></div>
+                <div className="h-3 bg-slate-200 rounded w-40"></div>
+              </div>
+              <div className="space-y-3 pt-4 border-t border-slate-100">
+                {[1, 2, 3].map(i => (
+                  <div key={i} className="flex items-center justify-between">
+                    <div className="h-3 bg-slate-200 rounded w-24"></div>
+                    <div className="h-3 bg-slate-200 rounded w-16"></div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      ) : (
         <div className="grid gap-6 md:grid-cols-3">
           {['daily', 'weekly', 'monthly'].map(period => {
             const summary = metricsSummary[period];
