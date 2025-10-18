@@ -1327,7 +1327,7 @@ function DashboardApp() {
 
         {/* Favorites Section */}
         <div className="px-4 mb-6 mt-6">
-          <div className="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-3 px-3">Favorites</div>
+          <div className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-3 px-3">Favorites</div>
           <nav className="space-y-1">
             <button
               onClick={() => {
@@ -1335,7 +1335,7 @@ function DashboardApp() {
                 // Scroll to top of dashboard to see metrics
                 setTimeout(() => window.scrollTo({ top: 0, behavior: 'smooth' }), 100);
               }}
-              className="flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-blue-50 w-full text-left transition-all"
+              className="flex items-center gap-3 px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-blue-50 w-full text-left transition-all"
             >
               <span>📊</span> Quick Stats
             </button>
@@ -1348,7 +1348,7 @@ function DashboardApp() {
                   form?.scrollIntoView({ behavior: 'smooth', block: 'start' });
                 }, 100);
               }}
-              className="flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-blue-50 w-full text-left transition-all"
+              className="flex items-center gap-3 px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-blue-50 w-full text-left transition-all"
             >
               <span>➕</span> Add Entry
             </button>
@@ -1357,13 +1357,13 @@ function DashboardApp() {
 
         {/* Main Menu */}
         <div className="px-4 mb-6 flex-1">
-          <div className="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-2 px-3">Main Menu</div>
+          <div className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-3 px-3">Main Menu</div>
           <nav className="space-y-1">
             {['Dashboard', 'Analytics', 'Accounts', 'Settings'].map(tab => (
               <button
                 key={tab}
                 onClick={() => setActiveTab(tab)}
-                className={`flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium w-full text-left transition-all ${
+                className={`flex items-center gap-3 px-3 py-2.5 rounded-lg text-base font-medium w-full text-left transition-all ${
                   activeTab === tab
                     ? 'bg-gradient-to-r from-blue-100 to-sky-100 text-blue-900 shadow-sm'
                     : 'text-slate-700 hover:bg-blue-50'
