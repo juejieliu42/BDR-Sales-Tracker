@@ -1314,13 +1314,13 @@ function DashboardApp() {
       {/* Sidebar */}
       <aside className="w-72 bg-white/80 backdrop-blur-sm border-r border-blue-200/50 flex flex-col shadow-lg fixed left-0 top-0 h-screen overflow-y-auto">
         <div className="p-6 border-b border-blue-200/50">
-          <div className="flex items-center gap-3">
-            <div className="h-14 w-14 rounded-xl bg-white border-2 border-blue-200 flex items-center justify-center shadow-md p-2">
+          <div className="flex items-center gap-4">
+            <div className="h-16 w-16 rounded-xl bg-white border-2 border-blue-200 flex items-center justify-center shadow-md p-2">
               <img src={logo} alt="Logo" className="h-full w-full object-contain" />
             </div>
             <div>
-              <h1 className="text-xl font-bold text-slate-900">BDR Tracker</h1>
-              <p className="text-xs text-slate-500">Sales Performance</p>
+              <h1 className="text-2xl font-bold text-slate-900">BDR Tracker</h1>
+              <p className="text-sm text-slate-500">Sales Performance</p>
             </div>
           </div>
         </div>
