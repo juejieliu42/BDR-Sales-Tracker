@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState, memo } from 'react';
 import axios from 'axios';
 import {
   ResponsiveContainer,
@@ -400,7 +400,7 @@ function Analytics({ apiUrl, ready = true, token }) {
   );
 }
 
-export default Analytics;
+export default memo(Analytics);
 
 
 

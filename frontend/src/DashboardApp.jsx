@@ -1385,10 +1385,12 @@ function DashboardApp() {
         <div className="mt-auto p-4 border-t border-blue-200/50 bg-white/40">
           <div className="flex items-center gap-3 mb-2">
             <div className="h-9 w-9 rounded-full bg-gradient-to-br from-blue-500 to-sky-500 flex items-center justify-center text-white text-sm font-bold shadow-md">
-              {user?.email?.[0]?.toUpperCase() || 'U'}
+              {user?.user_metadata?.full_name?.[0]?.toUpperCase() || user?.email?.[0]?.toUpperCase() || 'U'}
             </div>
             <div className="flex-1 min-w-0">
-              <div className="text-sm font-medium text-slate-900 truncate">{user?.email || 'User'}</div>
+              <div className="text-sm font-medium text-slate-900 truncate">
+                {user?.user_metadata?.full_name || user?.email || 'User'}
+              </div>
               <button
                 onClick={handleSignOut}
                 className="text-xs text-slate-500 hover:text-blue-700 transition-colors font-medium"
